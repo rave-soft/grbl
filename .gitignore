@@ -5,4 +5,5 @@
 *.d
 
 README.md
-./.idea
+.idea
+.pio
